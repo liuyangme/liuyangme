@@ -1,12 +1,10 @@
 ### Hi 👋, I'm Liu Yang (刘阳), a Research Fellow at Nanyang Technological University (NTU) in Singapore and received my PhD from Sun Yat-sen University (Guangdong) 🐼.
 
 - 💬 **My research interests**:
-  * Human-centric computer vision (e.g. 3D human pose estimation, Human mesh recovery)
-  * 3D computer vision
-  * Real-time image processing on FPGA & MPSoC
-  * Infrared small target detection
-  * Stereo matching
-
+  * Human-centric Computer Vision
+  * Infrared Image Processing and Analysis
+  * Real-Time Image Processing on FPGAs and MPSoCs
+  * Intelligent Electro-Optical Perception
 
 - 📫 **Reach me**:
   * E-mail 👉 *yg.liu@ntu.edu.sg*
